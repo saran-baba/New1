@@ -24,9 +24,22 @@ Things to reflect on:
   
 */
 
-let a = "Alice";
+/*let a = "Alice";
 let b = 5;
 let c = 20;
 let d = a + " bought " + b + " items for $" + c + ".";
 
-console.log(d);
+console.log(d); */
+
+
+let customerName = "Alice";
+let numberOfItems;
+numberOfItems = 5;
+let totalAmount = 20;
+let purchaseDetails = customerName + " bought " + numberOfItems +" items for $ " + totalAmount +".";
+console.log("Total Sale:");
+console.log(purchaseDetails);
+
+/* this naming gives description of every variable.
+This gives a better idea of what is the purpose of the program.
+Also enables other team members to easily alter of debug when needed. */
